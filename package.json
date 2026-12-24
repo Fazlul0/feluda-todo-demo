@@ -1,0 +1,10 @@
+{
+  "name": "feluda-todo-demo",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "chalk": "4.1.2",
+    "prettier": "3.10.3"
+  },
+  "description": "Development dependencies for the Feluda SBOM demo"
+}
