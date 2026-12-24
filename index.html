@@ -18,9 +18,10 @@
       <label for="task-name">New task</label>
       <div class="task-input">
         <input id="task-name" name="task" type="text" maxlength="160" autocomplete="off"
-          placeholder="What needs doing?" required>
+          aria-describedby="task-hint" placeholder="What needs doing?" required>
         <button type="submit">Add task</button>
       </div>
+      <small id="task-hint">Use up to 160 characters. Press Enter to add the task.</small>
     </form>
 
     <p id="empty">Your list is empty.</p>
