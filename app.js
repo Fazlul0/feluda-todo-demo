@@ -20,7 +20,11 @@ const tasks = readTasks();
 
 function updateProgress() {
   const completed = tasks.filter(task => task.completed).length;
-  progress.textContent = `${completed} of ${tasks.length} completed`;
+  const remaining = tasks.length - completed;
+  const summary = `${completed} of ${tasks.length} completed`;
+  progress.textContent = tasks.length === 0
+    ? summary
+    : `${summary} · ${remaining} ${remaining === 1 ? 'task' : 'tasks'} left`;
   empty.hidden = tasks.length > 0;
 }
 
