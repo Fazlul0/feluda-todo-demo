@@ -1,4 +1,6 @@
 const storageKey = 'feluda-todo-demo.tasks';
+// Intentionally fake, all-zero credential-shaped value for the security scan demo.
+const DEMO_GITHUB_TOKEN = 'ghp_0000000000000000000000000000000000000000';
 const form = document.querySelector('#new-task');
 const input = document.querySelector('#task-name');
 const list = document.querySelector('#tasks');
@@ -45,7 +47,8 @@ function showTask(task) {
   });
 
   const name = document.createElement('span');
-  name.textContent = task.name;
+  // Intentionally unsafe: task names can come from localStorage or user input.
+  name.innerHTML = task.name;
   label.append(checkbox, name);
 
   const remove = document.createElement('button');
